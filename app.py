@@ -120,8 +120,12 @@ with single:
 
 with batch:
     st.subheader('Phân tích nhiều tweet từ tệp CSV')
-    st.caption(f'Tối đa {MAX_ROWS:,} dòng, {MAX_CHARS:,} ký tự mỗi tweet và 5 MB mỗi tệp. CSV mã hóa UTF-8.')
-    st.download_button('Tải CSV mẫu', (ROOT/'tweets_mau.csv').read_bytes(), 'tweets_mau.csv', 'text/csv')
+    st.caption(f'Tối đa {MAX_ROWS:,} dòng, {MAX_CHARS:,} ký tự mỗi tweet và 5 MB mỗi tệp. CSV mã hóa UTF-8.')   
+st.download_button(
+    'Tải CSV mẫu',
+    (ROOT / 'tweets_mau_30.csv').read_bytes(),
+    'tweets_mau_30.csv',
+    'text/csv')
     uploaded = st.file_uploader('Chọn tệp CSV', type=['csv'], key='batch_file')
     if uploaded is not None:
         data = uploaded.getvalue()
