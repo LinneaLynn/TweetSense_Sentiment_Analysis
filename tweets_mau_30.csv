@@ -1,0 +1,31 @@
+﻿id,tweet,expected_label
+1,The store has two branches in the city.,0
+2,The government announced the date of the next election.,0
+3,The meeting starts at nine tomorrow.,0
+4,"The train was late again, and I missed my appointment.",-1
+5,I hate waiting for hours without any information.,-1
+6,I am happy to see more investment in public education.,1
+7,This update is much better than the previous one.,1
+8,The company released its quarterly report this morning.,0
+9,The library opens at eight on weekdays.,0
+10,The application requires an email address to register.,0
+11,The team's performance was impressive. Well done!,1
+12,I regret buying this product because it broke after one day.,-1
+13,I do not like the way this issue was handled.,-1
+14,The internet connection was terrible throughout the meeting.,-1
+15,The conference will be held in New Delhi next month.,0
+16,The new policy is unfair to many workers.,-1
+17,I love the new library. It is clean and comfortable.,1
+18,The train is scheduled to arrive at platform three.,0
+19,The university published the examination schedule.,0
+20,The customer support team was helpful and friendly.,1
+21,The report contains three tables and two charts.,0
+22,The application keeps crashing. I am really frustrated.,-1
+23,The train service was excellent today.,1
+24,The customer support team ignored my complaint.,-1
+25,The application works perfectly and saves me time.,1
+26,What a beautiful day for a walk in the park!,1
+27,The latest update caused several frustrating problems.,-1
+28,I really enjoyed the event and had a wonderful time.,1
+29,I am delighted with the progress of this project.,1
+30,I am disappointed with the service today.,-1

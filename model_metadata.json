@@ -1,0 +1,11 @@
+{
+  "model_sha256": "f6f9ee0a0336df343d40d1526994d087ca68bf3622a50c569069be39dd4258d1",
+  "test_size": 32169,
+  "test_metrics": {
+    "Accuracy": 0.9419938450060618,
+    "Precision_macro": 0.934546583340873,
+    "Recall_macro": 0.9377171273718158,
+    "F1_macro": 0.9360416940932955
+  },
+  "python_version": "3.13.18"
+}
